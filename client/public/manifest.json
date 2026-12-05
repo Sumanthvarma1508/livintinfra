@@ -1,0 +1,15 @@
+{
+    "short_name": "LIVINTINFRA",
+    "name": "LIVINTINFRA - Interior Design & Home Solutions",
+    "icons": [
+        {
+            "src": "favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#1e3a8a",
+    "background_color": "#ffffff"
+}
